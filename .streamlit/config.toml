@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#7C5CFF"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#141B33"
+textColor = "#E8ECF8"
+
+[server]
+address = "127.0.0.1"
+maxUploadSize = 200
+
+[browser]
+# No telemetry: nothing about your usage leaves this machine.
+gatherUsageStats = false

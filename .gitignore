@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+budgets.json
+custom_rules.json
+.DS_Store
